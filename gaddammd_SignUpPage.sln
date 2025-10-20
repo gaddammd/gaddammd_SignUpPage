@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "gaddammd_SignUpPage", "gaddammd_SignUpPage.csproj", "{B98087BD-656F-6F8B-3354-DF41987A7292}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B98087BD-656F-6F8B-3354-DF41987A7292}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B98087BD-656F-6F8B-3354-DF41987A7292}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B98087BD-656F-6F8B-3354-DF41987A7292}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B98087BD-656F-6F8B-3354-DF41987A7292}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8CA40BA5-0E1E-44F9-B534-9A5BAA1245AD}
+	EndGlobalSection
+EndGlobal
